@@ -1,0 +1,13 @@
+#AVERAGE CALCULATOR CODE
+
+numbers = int(input("How many numbers will you input?"))
+
+total = 0
+
+for i in range(numbers):
+    element = float(input("Please enter a number:"))
+    total = total + element
+
+average = total/numbers
+
+print("The average is:", average)
